@@ -1,0 +1,19 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:47:01 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Fri Dec 25 15:29:19 2026
+# Process ID: 41854
+# Current directory: /home/abhay/Xilinx/ELD_Project_and_IEP/rfsoc_df/03_spectrum_analyzer/03_spectrum_analyzer.runs/design_1_axi_dma_1_0_synth_1
+# Command line: vivado -log design_1_axi_dma_1_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_axi_dma_1_0.tcl
+# Log file: /home/abhay/Xilinx/ELD_Project_and_IEP/rfsoc_df/03_spectrum_analyzer/03_spectrum_analyzer.runs/design_1_axi_dma_1_0_synth_1/design_1_axi_dma_1_0.vds
+# Journal file: /home/abhay/Xilinx/ELD_Project_and_IEP/rfsoc_df/03_spectrum_analyzer/03_spectrum_analyzer.runs/design_1_axi_dma_1_0_synth_1/vivado.jou
+# Running On: ap-pop, OS: Linux, CPU Frequency: 2270.033 MHz, CPU Physical cores: 12, Host memory: 16061 MB
+#-----------------------------------------------------------
+source design_1_axi_dma_1_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 2623.129 ; gain = 11.965 ; free physical = 1934 ; free virtual = 12319
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/abhay/Xilinx/ELD_Project_and_IEP/rfsoc_df/RFSoC-PYNQ-master/boards/ip/packet_generator_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/abhay/Xilinx/Vivado/2022.1/data/ip'.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP design_1_axi_dma_1_0, cache-ID = e64a50617029688d.
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 25 15:29:33 2026...

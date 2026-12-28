@@ -1,0 +1,110 @@
+{
+   "ActiveEmotionalView":"Color Coded",
+   "Color Coded_ExpandedHierarchyInLayout":"",
+   "Color Coded_Layers":"/zynq_ultra_ps_e_0_pl_resetn0:true|/usp_rf_data_converter_0_clk_dac0:true|/zynq_ultra_ps_e_0_pl_clk0:true|/rst_usp_rf_data_converter_0_307M_peripheral_aresetn:true|/rst_usp_rf_data_converter_0_307M_interconnect_aresetn:true|/rst_ps8_0_99M_peripheral_aresetn:true|",
+   "Color Coded_Layout":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port sysref_in -pg 1 -lvl 0 -x -430 -y 1100 -defaultsOSRD
+preplace port adc2_clk -pg 1 -lvl 0 -x -430 -y 1010 -defaultsOSRD
+preplace port vin2_01 -pg 1 -lvl 0 -x -430 -y 1070 -defaultsOSRD
+preplace port dac0_clk -pg 1 -lvl 0 -x -430 -y 1040 -defaultsOSRD
+preplace port vout00 -pg 1 -lvl 9 -x 2970 -y 1090 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 6 -x 1970 -y 760 -defaultsOSRD
+preplace inst usp_rf_data_converter_0 -pg 1 -lvl 8 -x 2810 -y 1100 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 4 -x 970 -y 520 -defaultsOSRD
+preplace inst ps8_0_axi_periph -pg 1 -lvl 7 -x 2450 -y 220 -defaultsOSRD
+preplace inst rst_ps8_0_99M -pg 1 -lvl 3 -x 500 -y 480 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 5 -x 1490 -y 710 -defaultsOSRD
+preplace inst rst_usp_rf_data_converter_0_307M -pg 1 -lvl 4 -x 970 -y 910 -defaultsOSRD
+preplace inst axi_dma_1 -pg 1 -lvl 4 -x 970 -y 100 -defaultsOSRD
+preplace inst axi_dma_2 -pg 1 -lvl 4 -x 970 -y 280 -defaultsOSRD -resize 300 156
+preplace inst packet_generator_0 -pg 1 -lvl 3 -x 500 -y 690 -defaultsOSRD
+preplace inst ps8_0_axi_periph_1 -pg 1 -lvl 2 -x 130 -y 680 -defaultsOSRD
+preplace inst rst_usp_rf_data_converter_0_307M_1 -pg 1 -lvl 1 -x -220 -y 720 -defaultsOSRD
+preplace inst axi_smc_1 -pg 1 -lvl 5 -x 1490 -y 520 -defaultsOSRD
+preplace netloc rst_ps8_0_99M_peripheral_aresetn 1 3 5 760 640 1180J 350 NJ 350 2270 40 2660J
+preplace netloc rst_usp_rf_data_converter_0_307M_1_peripheral_aresetn 1 1 7 -40 550 290 370 710J 650 1220 370 NJ 370 2280J 450 2640J
+preplace netloc rst_usp_rf_data_converter_0_307M_interconnect_aresetn 1 4 4 1190 1020 NJ 1020 NJ 1020 2600J
+preplace netloc rst_usp_rf_data_converter_0_307M_peripheral_aresetn 1 4 1 1230 740n
+preplace netloc usp_rf_data_converter_0_clk_adc2 1 0 9 -400 620 -30 560 280 340 770 410 1170 380 1650 1010 NJ 1010 2610 1270 2950
+preplace netloc usp_rf_data_converter_0_clk_dac0 1 3 6 790 670 1250 620 1640 1000 NJ 1000 2620 1280 2940
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 2 6 320 360 730 660 1240J 610 1670 610 2300 990 2650J
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 7 -410 460 NJ 460 310 380 680 810 NJ 810 1630J 870 2270
+preplace netloc adc2_clk_1 1 0 8 NJ 1010 NJ 1010 NJ 1010 NJ 1010 1150J 1030 NJ 1030 NJ 1030 NJ
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 4 4 1190J 410 NJ 410 NJ 410 2670
+preplace netloc axi_dma_0_M_AXI_MM2S 1 4 1 1200 500n
+preplace netloc axi_dma_0_M_AXI_SG 1 4 1 1210 480n
+preplace netloc axi_dma_1_M_AXI_S2MM 1 4 1 1250 80n
+preplace netloc axi_dma_2_M_AXI_S2MM 1 4 1 1240 260n
+preplace netloc axi_smc_1_M00_AXI 1 5 1 1660 520n
+preplace netloc axi_smc_M00_AXI 1 5 1 N 710
+preplace netloc dac0_clk_1 1 0 8 NJ 1040 NJ 1040 NJ 1040 NJ 1040 NJ 1040 NJ 1040 NJ 1040 2630J
+preplace netloc packet_generator_0_M_AXIS_IM 1 3 1 740 260n
+preplace netloc packet_generator_0_M_AXIS_RE 1 3 1 690 80n
+preplace netloc ps8_0_axi_periph_1_M00_AXI 1 2 1 300 650n
+preplace netloc ps8_0_axi_periph_M00_AXI 1 3 5 790 420 NJ 420 NJ 420 NJ 420 2650
+preplace netloc ps8_0_axi_periph_M01_AXI 1 7 1 2680 210n
+preplace netloc ps8_0_axi_periph_M02_AXI 1 3 5 780 390 NJ 390 1670J 430 NJ 430 2640
+preplace netloc ps8_0_axi_periph_M03_AXI 1 3 5 790 400 NJ 400 NJ 400 NJ 400 2610
+preplace netloc sysref_in_1 1 0 8 -400J 1090 NJ 1090 NJ 1090 NJ 1090 NJ 1090 NJ 1090 NJ 1090 NJ
+preplace netloc usp_rf_data_converter_0_m20_axis 1 2 7 310 580 720J 620 1230J 430 1660J 440 NJ 440 NJ 440 2940
+preplace netloc usp_rf_data_converter_0_m21_axis 1 2 7 320 590 700J 630 1160J 30 NJ 30 NJ 30 NJ 30 2950
+preplace netloc usp_rf_data_converter_0_vout00 1 8 1 N 1090
+preplace netloc vin2_01_1 1 0 8 NJ 1070 NJ 1070 NJ 1070 NJ 1070 NJ 1070 NJ 1070 NJ 1070 NJ
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 6 1 2290 100n
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM1_FPD 1 1 6 -20 350 NJ 350 750J 380 1150J 360 NJ 360 2270
+levelinfo -pg 1 -430 -220 130 500 970 1490 1970 2450 2810 2970
+pagesize -pg 1 -db -bbox -sgen -540 0 3070 1480
+",
+   "Color Coded_ScaleFactor":"0.514571",
+   "Color Coded_TopLeft":"-538,-126",
+   "Default View_ScaleFactor":"0.637829",
+   "Default View_TopLeft":"-108,-180",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeReset":"true",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/zynq_ultra_ps_e_0_pl_resetn0:false|/usp_rf_data_converter_0_clk_dac0:false|/zynq_ultra_ps_e_0_pl_clk0:false|/rst_usp_rf_data_converter_0_307M_peripheral_aresetn:false|/rst_usp_rf_data_converter_0_307M_interconnect_aresetn:false|/rst_ps8_0_99M_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"0.652547",
+   "Interfaces View_TopLeft":"-107,-342",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port sysref_in -pg 1 -lvl 0 -x 0 -y 670 -defaultsOSRD
+preplace port adc2_clk -pg 1 -lvl 0 -x 0 -y 580 -defaultsOSRD
+preplace port vin2_01 -pg 1 -lvl 0 -x 0 -y 640 -defaultsOSRD
+preplace port dac0_clk -pg 1 -lvl 0 -x 0 -y 610 -defaultsOSRD
+preplace port vout00 -pg 1 -lvl 7 -x 2340 -y 660 -defaultsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 4 -x 1420 -y 290 -defaultsOSRD
+preplace inst usp_rf_data_converter_0 -pg 1 -lvl 6 -x 2190 -y 670 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 2 -x 610 -y 280 -defaultsOSRD
+preplace inst ps8_0_axi_periph -pg 1 -lvl 5 -x 1890 -y 340 -defaultsOSRD
+preplace inst rst_ps8_0_99M -pg 1 -lvl 1 -x 210 -y 340 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 3 -x 960 -y 90 -defaultsOSRD
+preplace inst rst_usp_rf_data_converter_0_307M -pg 1 -lvl 2 -x 610 -y 490 -defaultsOSRD
+preplace netloc usp_rf_data_converter_0_clk_dac0 1 1 6 420 170 820 190 1110 770 NJ 770 2050 500 2320
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 6 30 440 410 590 820J 570 1120 400 1730 680 NJ
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 0 5 20 240 400 390 790J 420 NJ 420 1720
+preplace netloc rst_ps8_0_99M_peripheral_aresetn 1 1 5 390 380 NJ 380 1100J 410 1740 700 NJ
+preplace netloc rst_usp_rf_data_converter_0_307M_peripheral_aresetn 1 2 1 810 120n
+preplace netloc rst_usp_rf_data_converter_0_307M_interconnect_aresetn 1 2 4 790 760 NJ 760 NJ 760 NJ
+preplace netloc sysref_in_1 1 0 6 NJ 670 NJ 670 810J 660 NJ 660 NJ 660 NJ
+preplace netloc adc2_clk_1 1 0 6 NJ 580 390J 600 NJ 600 NJ 600 NJ 600 NJ
+preplace netloc vin2_01_1 1 0 6 NJ 640 NJ 640 NJ 640 NJ 640 NJ 640 NJ
+preplace netloc dac0_clk_1 1 0 6 NJ 610 NJ 610 NJ 610 NJ 610 NJ 610 2040J
+preplace netloc usp_rf_data_converter_0_vout00 1 6 1 N 660
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 4 1 N 260
+preplace netloc ps8_0_axi_periph_M00_AXI 1 1 5 430 180 NJ 180 NJ 180 NJ 180 2060
+preplace netloc ps8_0_axi_periph_M01_AXI 1 5 1 2060 350n
+preplace netloc axi_dma_0_M_AXI_MM2S 1 2 1 790 60n
+preplace netloc axi_smc_M00_AXI 1 3 1 1120 90n
+preplace netloc axi_dma_0_M_AXI_SG 1 2 1 800 80n
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 2 4 800 580 NJ 580 NJ 580 NJ
+levelinfo -pg 1 0 210 610 960 1420 1890 2190 2340
+pagesize -pg 1 -db -bbox -sgen -110 0 2440 840
+"
+}
+{
+   "da_axi4_cnt":"12",
+   "da_board_cnt":"2",
+   "da_rf_converter_usp_cnt":"1",
+   "da_zynq_ultra_ps_e_cnt":"1"
+}
